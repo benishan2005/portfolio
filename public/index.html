@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Corrected 'device-with' to 'device-width' for proper responsiveness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thunder Zeus</title>
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+
+</head>
+
+<body>
+    <div id="popup" class="popup">
+        This action is disabled.
+    </div>
+    <canvas id="spiderWebCanvas"></canvas>
+
+    <!-- Content to be displayed on top of the animation -->
+    <div class="content">
+
+    </div>
+
+    <header class="header">
+        <a href="#home" class="logo">Thunder
+            <span>Zeus</span></a>
+
+        <!-- Mobile menu icon -->
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">HOME</a>
+            <a href="#education">EDUCATION</a>
+            <a href="#services">PROJECT</a>
+            <a href="#skils">SKILLS</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, it's <span id="name">Benishan Geofray B S</span></h1>
+            <h3 class="text-animation"> I'm a <span></span></h3>
+            <p>"I’m Benishan Geofray, an AI & Data Science student at Vel Tech Multi Tech with skills in Python, machine
+                learning, and data analysis"</p>
+
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/benishangeofray05/"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/benishan2005" target="_blank"><i class='bx bxl-github'></i></a>
+                <a href="https://www.instagram.com/thunder__zeus__?igsh=aWhhbHd0Y3oxNmtj"><i
+                        class='bx bxl-instagram'></i></a>
+                <a href="https://x.com/BenishanGeofray"><i class='bx bxl-twitter'></i></a>
+            </div>
+
+            <div class="btn-group">
+                <a href="/Resume.pdf" class="btn">Download CV</a>
+                <a href="#contact" class="btn">Contact</a>
+            </div>
+        </div>
+        <div class="home-img">
+            <img src="images/my photo.jpg" alt="Benishan's Photo">
+        </div>
+    </section>
+
+    <section class="education" id="education">
+        <h2 class="heading">My <span>EDUCATION</span></h2>
+
+        <div class="timeline-items">
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2023</div>
+                <div class="timeline-content">
+                    <h3>High School</h3>
+                    <p>I’m Benishan Geofray,I completed my schooling at Good Shepard Matriculation Secondary School,
+                        Marthandam.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2027</div>
+                <div class="timeline-content">
+                    <h3>University</h3>
+                    <p>I'm Currently pursuing a degree in Artificial Intelligence and Data Science at Vel Tech Multi
+                        Tech Engineering College.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2024</div>
+                <div class="timeline-content">
+                    <h3>Internship</h3>
+                    <p>"I have completed an internship in AI/ML at Srishti Innovative, and I am passionate about
+                        creating intelligent, data-driven solutions."</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2027</div>
+                <div class="timeline-content">
+                    <h3>Job </h3>
+                    <p>"I" am eager to apply my knowledge to real-world projects and contribute to innovative,
+                        data-driven solutions in a professional environment."</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="services" id="services">
+
+        <h2 class="heading">MY <span>PROJECT</span></h2>
+
+        <div class="service-container">
+        
+
+            <div class="service-box">
+                
+                <div class="service-info">
+                   
+                    <div class="service-pop">
+                        <a href="https://github.com/benishan2005" target="_blank"><i class='bx bxl-github'></i></a>
+                        <h2>PROJECT</h2>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-box">
+                <div class="service-info">
+                    
+                    <div class="service-pop">
+                        <a href="https://github.com/benishan2005" target="_blank"><i class='bx bxl-github'></i></a>
+                        <h2>PROJECT</h2>
+
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-box">
+                <div class="service-info">
+                    
+                    <div class="service-pop">
+                        <a href="https://github.com/benishan2005" target="_blank"><i class='bx bxl-github'></i></a>
+                        <h2>PROJECT</h2>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-box">
+                <div class="service-info">
+                   
+                    <div class="service-pop">
+                        <a href="https://github.com/benishan2005" target="_blank"><i class='bx bxl-github'></i></a>
+                        <h2>PROJECT</h2>
+
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <section class="skills-section" id="skils">
+        <h2 class="heading">MY <span>SKILLS</span></h2>
+        <div class="skills-grid">
+            <div class="skill-card" data-percentage="90" data-color="#00ff00">
+                <div class="circle">
+                    <svg>
+                        <circle cx="70" cy="70" r="60"></circle>
+                        <circle cx="70" cy="70" r="60" class="progress"></circle>
+                    </svg>
+                    <div class="number">
+                        <h2>0<span>%</span></h2>
+                    </div>
+                </div>
+                <h3>HTML</h3>
+            </div>
+
+            <div class="skill-card" data-percentage="85" data-color="#00bfff">
+                <div class="circle">
+                    <svg>
+                        <circle cx="70" cy="70" r="60"></circle>
+                        <circle cx="70" cy="70" r="60" class="progress"></circle>
+                    </svg>
+                    <div class="number">
+                        <h2>0<span>%</span></h2>
+                    </div>
+                </div>
+                <h3>CSS</h3>
+            </div>
+
+            <div class="skill-card" data-percentage="60" data-color="#ff00ff">
+                <div class="circle">
+                    <svg>
+                        <circle cx="70" cy="70" r="60"></circle>
+                        <circle cx="70" cy="70" r="60" class="progress"></circle>
+                    </svg>
+                    <div class="number">
+                        <h2>0<span>%</span></h2>
+                    </div>
+                </div>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="skill-card" data-percentage="75" data-color="#ff9900">
+                <div class="circle">
+                    <svg>
+                        <circle cx="70" cy="70" r="60"></circle>
+                        <circle cx="70" cy="70" r="60" class="progress"></circle>
+                    </svg>
+                    <div class="number">
+                        <h2>0<span>%</span></h2>
+                    </div>
+                </div>
+                <h3>Python</h3>
+            </div>
+
+            <div class="skill-card" data-percentage="70" data-color="#00ffd5">
+                <div class="circle">
+                    <svg>
+                        <circle cx="70" cy="70" r="60"></circle>
+                        <circle cx="70" cy="70" r="60" class="progress"></circle>
+                    </svg>
+                    <div class="number">
+                        <h2>0<span>%</span></h2>
+                    </div>
+                </div>
+                <h3>React</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <h2 class="heading">CONTACT <span>ME</span></h2>
+        <form class="contact-form">
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/benishangeofray05" target="_blank"><i
+                        class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/benishan2005" target="_blank"><i class='bx bxl-github'></i></a>
+                <a href="https://www.instagram.com/thunder_zeus_?igsh=aWhhbHd0Y3oxNmtj" target="_blank"><i
+                        class='bx bxl-instagram'></i></a>
+                <a href="https://x.com/BenishanGeofray" target="_blank"><i class='bx bxl-twitter'></i></a>
+            </div>
+
+    </section>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2023 by Thunder Zeus | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- Custom Message Modal -->
+    <div id="messageModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <p id="modalMessage"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
